@@ -5,7 +5,7 @@ import { PopupType } from "../PopupType";
 import styled from "styled-components";
 import { useScriptPopup } from "../popupHook";
 import { CusText } from "components/ui/typography";
-import { ButtonGroup, Position, Wrapper } from "styles/components";
+import { ButtonGroup } from "styles/components";
 import Button from "components/ui/Button";
 import {
   ButtonColor,

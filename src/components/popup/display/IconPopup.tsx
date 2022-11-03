@@ -6,7 +6,7 @@ import {
 import React from "react";
 import { IIconPopupData, PopupType } from "../PopupType";
 import styled from "styled-components";
-import { Item, Position, Text, Wrapper } from "styles/components";
+import { Text } from "styles/components";
 import Button from "../../ui/Button";
 import { IButton } from "../../../commons/popup/store/absPopupVo";
 import { CusText } from "components/ui/typography";
@@ -41,43 +41,7 @@ const IconPopup = (): JSX.Element => {
   };
   return (
     // <AbsPopup type={PopupType.ICON}>
-    <PopupWrapper>
-      <Wrapper column>
-        {popupDo.data?.isCloseBtn && (
-          <PopupHeader>
-            <CloseButton onClick={() => close()}>x</CloseButton>
-          </PopupHeader>
-        )}
-        <IconComponent
-          isCloseBtn={popupDo.data?.isCloseBtn}
-          src={popupDo.data?.icon}
-        />
-        <PopupBody>
-          <Position>
-            <CusText text={popupDo.data?.title} />
-          </Position>
-          <Position>
-            <CusText text={popupDo.data?.message} color="#363636" />
-          </Position>
-        </PopupBody>
-      </Wrapper>
-      <Wrapper
-        column
-        padding="10px 0 0 0"
-        borderT={checkBorder(popupDo.data?.buttons)}
-      >
-        <Position yAxis="space-around">
-          {popupDo.data?.buttons?.map((item: IButton, idx: number) => (
-            <Button
-              key={"btn-" + idx}
-              {...item}
-              kinds={ButtonType.NONE}
-              onClick={close.bind(null, item?.state, undefined)}
-            />
-          ))}
-        </Position>
-      </Wrapper>
-    </PopupWrapper>
+    <PopupWrapper>pop</PopupWrapper>
     // </AbsPopup>
   );
 };

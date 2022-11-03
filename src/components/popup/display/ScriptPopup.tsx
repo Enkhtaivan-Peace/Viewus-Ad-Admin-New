@@ -5,7 +5,6 @@ import { PopupType } from "../PopupType";
 import styled from "styled-components";
 import { useScriptPopup } from "../popupHook";
 import { CusText } from "components/ui/typography";
-import { Position, Wrapper } from "styles/components";
 import Button from "components/ui/Button";
 import {
   ButtonColor,
@@ -37,48 +36,6 @@ const ScriptPopup: FC = (): JSX.Element => {
   const prepareData = popupDo.data?.split(",");
   return (
     <ScriptPopupWrapper>
-      <Wrapper column borderB padding="7px 11px">
-        <Position yAxis="space-between">
-          <CusText text="HeaderText" />
-          <CloseButton>x</CloseButton>
-        </Position>
-      </Wrapper>
-      <Wrapper padding="10px">
-        <ButtonWrapper>
-          <Position gap="5px">
-            <Button
-              kinds={ButtonType.NORMAL}
-              btnSize={ButtonSize.CUSTCARD}
-              btnShape={ButtonShape.Round}
-              color={ButtonColor.WHITE}
-              thin={false}
-              ellipsis={true}
-              text="PP사 이름"
-              onClick={() => console.log("clicked...")}
-            />
-            <Button
-              kinds={ButtonType.NORMAL}
-              btnSize={ButtonSize.CUSTCARD}
-              btnShape={ButtonShape.Round}
-              color={ButtonColor.WHITE}
-              thin={false}
-              ellipsis={true}
-              text="PP사 이름"
-              onClick={() => console.log("clicked...")}
-            />
-            <Button
-              kinds={ButtonType.NORMAL}
-              btnSize={ButtonSize.CUSTCARD}
-              btnShape={ButtonShape.Round}
-              color={ButtonColor.WHITE}
-              thin={false}
-              ellipsis={true}
-              text="PP사 이름"
-              onClick={() => console.log("clicked...")}
-            />
-          </Position>
-        </ButtonWrapper>
-      </Wrapper>
       <Body>{popupDo.data}</Body>
     </ScriptPopupWrapper>
   );

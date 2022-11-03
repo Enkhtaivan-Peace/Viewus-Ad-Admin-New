@@ -15,7 +15,6 @@ import { useDispatch } from "react-redux";
 import { PopupType } from "./PopupType";
 import { useAbsAlert, useAbsConfirm } from "commons/popup/store/absPopupHook";
 import Button, { IButtonProps } from "components/ui/Button";
-import { Wrapper } from "../../styles/components";
 const commonButton = {
   color: ButtonColor.PRIMARY,
   btnSize: ButtonSize.MD,
@@ -90,7 +89,6 @@ export function useIconPopup() {
           ],
           isCloseBtn,
         },
-        buttonWrapper: Wrapper,
         isClose: false,
         callBack: callBack,
       })
@@ -195,7 +193,6 @@ export function useDeletePopup() {
               { ...commonButton, text: "삭제", state: ButtonState.OK },
             ],
           },
-          buttonWrapper: Wrapper,
           isClose: false,
           callBack: callBack,
         })

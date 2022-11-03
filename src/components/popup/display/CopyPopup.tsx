@@ -7,7 +7,7 @@ import {
 import { ICopyPopupData, PopupType } from "../PopupType";
 import styled from "styled-components";
 import Button from "../../ui/Button";
-import { IconBtn, Text } from "styles/components";
+import { Text } from "styles/components";
 import {
   ButtonColor,
   ButtonIcon,

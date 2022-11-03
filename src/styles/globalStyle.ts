@@ -53,12 +53,14 @@ ${ResetStyle};
   --font-size-md: ${props => props.theme.fontSize.text.md}
   --font-size-lg: ${props => props.theme.fontSize.text.lg}
   --font-size-default: ${props => props.theme.fontSize.default}
+  --transition: 0.3s ease;
 }
 
 
 html {
   height: 100%;
   font-size: ${props => props.theme.fontSize.convert};
+  transition: var(--transition);
 }
 body {
   position: relative;

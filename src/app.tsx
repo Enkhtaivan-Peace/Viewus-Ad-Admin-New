@@ -7,7 +7,7 @@ import Popup from "commons/popup/PopupController";
 import LoadingView from "commons/loading/LoadingView";
 import Layer from "commons/layers/LayerController";
 
-import useLayout from "components/layouts/hooks/useLayout";
+import useLayout from "components/layouts/useLayout";
 import useAuth, { useLogout } from "pages/login/store/authHook";
 import { isTokenExpired, parseToken } from "utils/token_utils";
 import ProtectedRoute from "routers/ProtectedRoute";
